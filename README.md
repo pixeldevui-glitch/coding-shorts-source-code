@@ -1,34 +1,44 @@
-# 🚀 PixelDev-UI - Daily Coding Shorts & Components Source Code
+# PixelDev-UI // Coding Shorts & Reels Source Code 🚀
 
-Welcome to the official repository for **PixelDev-UI**! Here you'll find the complete, clean, and production-ready source code (HTML, CSS, JavaScript) for every UI component featured in our daily YouTube Shorts, Instagram Reels, and Facebook Reels.
+Welcome to the official source code repository for **PixelDev-UI**! Here you will find ultra-clean, modern, and production-ready UI components showcased in our viral YouTube Shorts and Instagram Reels.
 
-⭐ **Star this repository** to stay updated with daily new components!
-
----
-
-## 📂 Components Library
-
-| # | Component Name | Tech Stack | Folder |
-|---|---|---|---|
-| 01 | **Glassmorphism Sign In Card** | HTML5, CSS3, JS | [01-glassmorphic-signin](./01-glassmorphic-signin/) |
-| 02 | **Next-Gen OTP Verification Input** | HTML5, CSS3, JS | [02-otp-verification](./02-otp-verification/) |
-| 03 | **Cyberpunk Neon Button (Magnetic & Glow)** | HTML5, CSS3, JS | [03-cyberpunk-neon-button](./03-cyberpunk-neon-button/) |
+Follow our journey to 100k developers:
+- 📺 **YouTube**: [@pixeldev-UI](https://www.youtube.com/@pixeldev-UI)
+- 📸 **Instagram**: [@pixeldev.ui](https://www.instagram.com/pixeldev.ui/)
+- 💻 **GitHub**: [pixeldevui-glitch](https://github.com/pixeldevui-glitch)
 
 ---
 
-## ⚡ How to Use
-1. Clone or download this repository:
+## 📂 Featured Components
+
+### 🌟 New Batch (Batch 2 - 50s-60s High-Retention Series)
+| # | Component Name | Tech Stack | Live Demo Folder |
+|---|----------------|------------|------------------|
+| 04 | **3D Cyberpunk Music Player** | HTML5, Modern CSS, Web Audio UI | [`3d-cyberpunk-music-player/`](./3d-cyberpunk-music-player/) |
+| 05 | **Neumorphic Smart Climate Hub** | HTML5, Soft Neumorphism CSS, JS | [`neumorphic-smart-climate-hub/`](./neumorphic-smart-climate-hub/) |
+| 06 | **Apple Vision Pro Spatial UI** | 3D Raycasting, Glassmorphism, JS | [`apple-vision-pro-spatial-ui/`](./apple-vision-pro-spatial-ui/) |
+
+---
+
+### 📦 Previous Batch (Batch 1 - Micro-Interactions)
+| # | Component Name | Tech Stack | Live Demo Folder |
+|---|----------------|------------|------------------|
+| 01 | **Glassmorphism Sign-In Card** | HTML5, Backdrop-filter CSS | [`01-glassmorphic-signin/`](./01-glassmorphic-signin/) |
+| 02 | **OTP Verification Input** | HTML5, Smooth Transitions, JS | [`02-otp-verification/`](./02-otp-verification/) |
+| 03 | **Cyberpunk Neon Button** | CSS Pseudo-elements, Glow FX | [`03-cyberpunk-neon-button/`](./03-cyberpunk-neon-button/) |
+
+---
+
+## ⚡ How to Run Locally
+
+Each project is completely self-contained with no heavy npm frameworks needed:
+1. Clone this repository:
    ```bash
-   git clone https://github.com/PixelDev-UI/coding-shorts-source-code.git
+   git clone https://github.com/pixeldevui-glitch/coding-shorts-source-code.git
    ```
-2. Open any folder and launch `index.html` directly in your browser.
-3. Feel free to copy, modify, and use these components in your client and personal projects!
+2. Open any folder in **VS Code** (or any editor).
+3. Right-click on `index.html` and select **"Open with Live Server"** or just double-click `index.html` to view in any browser!
 
 ---
 
-## 📺 Follow Us for Daily UI & Code Drops
-- **YouTube:** [PixelDev-UI](https://youtube.com/@pixeldev-UI)
-- **Instagram:** `@pixeldev.ui`
-- **Facebook:** `PixelDev UI`
-
-💬 *Comment on any video if you want a specific component tutorial!*
+⭐ **Star this repository** if you found it useful! New UI drops every single day!
